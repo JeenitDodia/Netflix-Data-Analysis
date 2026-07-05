@@ -90,7 +90,6 @@ Extracted meaningful insights from the dataset to better understand Netflix's co
 - Python
 - Pandas
 - NumPy
-- Matplotlib *(if used)*
 - Jupyter Notebook
 
 ---
@@ -100,7 +99,6 @@ Extracted meaningful insights from the dataset to better understand Netflix's co
 - Data Cleaning
 - Exploratory Data Analysis (EDA)
 - Data Manipulation
-- Data Visualization *(if used)*
 - Python Programming
 - Analytical Thinking
 
@@ -129,7 +127,6 @@ Netflix-Data-Analysis
 ├── Netflix_Data_Analysis.ipynb
 ├── netflix_titles.csv
 ├── README.md
-└── requirements.txt
 ---
 
 ## Project Conclusion
